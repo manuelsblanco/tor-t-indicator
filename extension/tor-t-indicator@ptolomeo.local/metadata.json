@@ -1,0 +1,7 @@
+{
+  "uuid": "tor-t-indicator@ptolomeo.local",
+  "name": "Tor T Indicator",
+  "description": "A top-bar T that verifies Tor connectivity through a local SOCKS proxy.",
+  "shell-version": ["50"],
+  "version": 1
+}

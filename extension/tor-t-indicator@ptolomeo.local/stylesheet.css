@@ -1,0 +1,22 @@
+.tor-t-label {
+  font-weight: bold;
+  font-size: 15px;
+  min-width: 16px;
+  text-align: center;
+}
+
+.tor-t-connected {
+  color: #48d178;
+}
+
+.tor-t-disconnected {
+  color: #ed5b5b;
+}
+
+.tor-t-unknown {
+  color: #a0a0a0;
+}
+
+.tor-t-checking {
+  color: #f0c45a;
+}
