@@ -1,5 +1,5 @@
 {
-  "uuid": "tor-t-indicator@manuelsblanco.github.io",
+  "uuid": "tor-t-indicator@msb.local",
   "name": "Tor T Indicator",
   "description": "A top-bar T that verifies Tor connectivity through a local SOCKS proxy.",
   "shell-version": ["50"],

@@ -26,20 +26,20 @@ The system Tor service usually uses port 9050. This extension deliberately does 
 Log out and back in so GNOME discovers the new extension. Then enable it:
 
 ```bash
-gnome-extensions enable tor-t-indicator@manuelsblanco.github.io
+gnome-extensions enable tor-t-indicator@msb.local
 ```
 
 If you installed an earlier version with the previous UUID, remove that extension before installing this one. GNOME treats the new UUID as a separate extension.
 
-For updates, run `./install.sh` again, then log out and back in. GNOME Shell can keep the previous JavaScript module in memory after a disable/enable cycle. To remove it, disable the extension and delete `~/.local/share/gnome-shell/extensions/tor-t-indicator@manuelsblanco.github.io`.
+For updates, run `./install.sh` again, then log out and back in. GNOME Shell can keep the previous JavaScript module in memory after a disable/enable cycle. To remove it, disable the extension and delete `~/.local/share/gnome-shell/extensions/tor-t-indicator@msb.local`.
 
 ## Package for GitHub or GNOME Extensions
 
 ```bash
-gnome-extensions pack --out-dir dist extension/tor-t-indicator@manuelsblanco.github.io
+gnome-extensions pack --out-dir dist extension/tor-t-indicator@msb.local
 ```
 
-The source is in `extension/tor-t-indicator@manuelsblanco.github.io/`.
+The source is in `extension/tor-t-indicator@msb.local/`.
 
 ## Limitations
 

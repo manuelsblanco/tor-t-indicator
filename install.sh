@@ -2,7 +2,7 @@
 set -euo pipefail
 
 project_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-extension_uuid='tor-t-indicator@manuelsblanco.github.io'
+extension_uuid='tor-t-indicator@msb.local'
 source_dir="$project_dir/extension/$extension_uuid"
 target_dir="${XDG_DATA_HOME:-$HOME/.local/share}/gnome-shell/extensions/$extension_uuid"
 
