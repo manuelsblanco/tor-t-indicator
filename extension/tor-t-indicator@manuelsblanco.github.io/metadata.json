@@ -1,7 +1,7 @@
 {
-  "uuid": "tor-t-indicator@ptolomeo.local",
+  "uuid": "tor-t-indicator@manuelsblanco.github.io",
   "name": "Tor T Indicator",
   "description": "A top-bar T that verifies Tor connectivity through a local SOCKS proxy.",
   "shell-version": ["50"],
-  "version": 1
+  "url": "https://github.com/manuelsblanco/tor-t-indicator"
 }
